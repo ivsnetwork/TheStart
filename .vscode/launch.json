@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Java2",
+      "request": "launch",
+      "mainClass": "Java2",
+      "projectName": "New folder (3)_42193126"
+    },
+    {
+      "type": "java",
+      "name": "scann",
+      "request": "launch",
+      "mainClass": "scann",
+      "projectName": "New folder (3)_42193126"
+    },
+    {
+      "type": "java",
+      "name": "Java1",
+      "request": "launch",
+      "mainClass": "Java1",
+      "projectName": "New folder (3)_42193126"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "e:/New folder (3)",
+      "program": "e:/New folder (3)/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
